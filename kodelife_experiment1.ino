@@ -23,7 +23,7 @@ void setup() {
   pinMode(buttonPin, INPUT);
 }
 
-void loop() {
+ loop() {
   midiPot();
   midiPot2();
   button();
